@@ -9,4 +9,4 @@
 ## Project pages
 * [Assumptions](https://github.com/WheezePuppet/specnet/wiki/Assumptions) about the model we are choosing to make after deliberation
 * [Network](https://github.com/WheezePuppet/specnet/wiki/Network) modeling thoughts
-* References
+* Inspirational [References](https://github.com/WheezePuppet/specnet/wiki/References) to not lose track of
