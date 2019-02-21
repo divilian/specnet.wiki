@@ -10,7 +10,10 @@
         * Instead of a 2d-grid based agents or all-to-all connected agents, this work will attempt to study to outcome of dynamics on a specific social network structure.
 
 ## Project pages
+* Active [to dos](https://github.com/WheezePuppet/specnet/wiki/Todos)
+* Possible [Directions](https://github.com/WheezePuppet/specnet/wiki/Directions) the project may take
 * [Assumptions](https://github.com/WheezePuppet/specnet/wiki/Assumptions) about the model we are choosing to make after deliberation
-* [Network](https://github.com/WheezePuppet/specnet/wiki/Network) modeling thoughts
-* [Proto-institution](https://github.com/WheezePuppet/specnet/wiki/Protos) modeling thoughts
-* Inspirational [References](https://github.com/WheezePuppet/specnet/wiki/References) to not lose track of
+* Modeling thoughts:
+    * On [networks](https://github.com/WheezePuppet/specnet/wiki/Network)
+    * On [proto-institutions](https://github.com/WheezePuppet/specnet/wiki/Protos)
+* Some currently active [References](https://github.com/WheezePuppet/specnet/wiki/References)
