@@ -16,4 +16,6 @@
 * Modeling thoughts:
     * On [networks](https://github.com/WheezePuppet/specnet/wiki/Network)
     * On [proto-institutions](https://github.com/WheezePuppet/specnet/wiki/Protos)
+* Potential [publication venues](https://github.com/WheezePuppet/specnet/wiki/Venues)
 * Some currently active [References](https://github.com/WheezePuppet/specnet/wiki/References)
+
