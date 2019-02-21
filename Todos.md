@@ -9,3 +9,4 @@
 - [ ] More than two agents per proto (Stephen)
 - [ ] Proto pooling: insurance (Stephen)
 - [ ] Proto dissolution (Stephen)
+- [ ] Generate initial social network with [other network models](https://github.com/WheezePuppet/specnet/wiki/Network)
